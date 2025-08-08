@@ -21,7 +21,7 @@ export default function AdSlot({ slot, style, className }: Props) {
         const s = document.createElement("script");
         s.async = true;
         s.crossOrigin = "anonymous";
-        s.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${client}`;
+        s.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1684224416438879`;
         document.head.appendChild(s);
       }
       adsScriptInjected = true;
