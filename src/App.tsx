@@ -80,7 +80,8 @@ export default function App() {
 
       {/* Top Ad */}
       <div className="mb-4">
-        <AdSlot slot={import.meta.env.VITE_ADSENSE_SLOT_TOP || "0000000000"} />
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1684224416438879"
+            crossorigin="anonymous"></script>
       </div>
 
       <div className="grid md:grid-cols-2 gap-3 mb-4">
@@ -197,7 +198,8 @@ export default function App() {
 
       {/* Bottom Ad */}
       <div className="mt-6">
-        <AdSlot slot={import.meta.env.VITE_ADSENSE_SLOT_BOTTOM || "0000000001"} />
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1684224416438879"
+            crossorigin="anonymous"></script>
       </div>
 
       <p className="text-xs mt-4 text-gray-500">
